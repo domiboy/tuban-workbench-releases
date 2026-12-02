@@ -1,0 +1,10 @@
+{
+  "version": "0.4.3",
+  "tag": "v0.4.3",
+  "url": "https://github.com/domiboy/tuban-workbench-releases/releases/tag/v0.4.3",
+  "asset": "https://github.com/domiboy/tuban-workbench-releases/releases/download/v0.4.3/tuban-workbench-0.4.3.tgz",
+  "sha256": "a6c8a40b85dd35bf3d491464b5750dedd21553d429032924886f89b42caaaceb",
+  "notes": "共享缓存仓库只保留共享页一个入口，改为「选完即存」：\n\n- 设置页删除「共享缓存仓库」行；设置保存不再携带 `cacheStore`（避免设置页把共享页选的路径覆盖掉）。\n- 共享页删除「保存路径」按钮：点「选择文件夹」选完立即保存；路径输入框支持回车/失焦保存；\n  「恢复默认」立即保存空值（回到默认 `<批次上一级>/_tuban-cache`）。\n- 保存中禁用输入/按钮，成功后刷新缓存统计。",
+  "channel": "stable",
+  "publishedAt": "2026-12-02T14:14:23.386Z"
+}
